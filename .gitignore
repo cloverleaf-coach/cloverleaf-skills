@@ -1,0 +1,8 @@
+# Temp/scratch work (per workspace convention)
+.temp/
+
+# OS / editor cruft
+.DS_Store
+
+# Stray zip exports of skills
+*.skill

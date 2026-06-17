@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
+  "name": "cloverleaf",
+  "description": "Your personality-aware coach inside the flow of work. Pulls real Cloverleaf profiles and interpersonal dynamics to prep 1:1s, decode friction, land tough messages, and rehearse or repair hard conversations. Sharper with the Cloverleaf MCP connected, useful without it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Cloverleaf",
+    "email": "alex@cloverleaf.me"
+  },
+  "homepage": "https://cloverleaf.me",
+  "keywords": ["coaching", "cloverleaf", "personality", "feedback", "1-on-1", "leadership", "mcp"]
+}

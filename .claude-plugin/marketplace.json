@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cloverleaf-skills",
+  "description": "Cloverleaf coaching skills that leverage the Cloverleaf MCP, packaged as installable Claude Code / Claude Cowork plugins.",
+  "owner": {
+    "name": "Cloverleaf",
+    "email": "alex@cloverleaf.me"
+  },
+  "plugins": [
+    {
+      "name": "cloverleaf",
+      "source": "./plugins/cloverleaf",
+      "description": "Your personality-aware coach inside the flow of work. Pulls real Cloverleaf profiles and interpersonal dynamics to prep 1:1s, decode friction, land tough messages, and rehearse or repair hard conversations.",
+      "category": "productivity",
+      "keywords": ["coaching", "cloverleaf", "personality", "feedback", "1-on-1", "leadership", "mcp"]
+    }
+  ]
+}
