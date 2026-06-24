@@ -12,6 +12,7 @@
       "source": "./plugins/cloverleaf",
       "description": "Your personality-aware coach inside the flow of work. Pulls real Cloverleaf profiles and interpersonal dynamics to prep 1:1s, decode friction, land tough messages, and rehearse or repair hard conversations.",
       "category": "productivity",
+      "license": "MIT",
       "keywords": ["coaching", "cloverleaf", "personality", "feedback", "1-on-1", "leadership", "mcp"]
     }
   ]

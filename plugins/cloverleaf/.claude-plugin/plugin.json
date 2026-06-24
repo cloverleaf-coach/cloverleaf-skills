@@ -8,5 +8,6 @@
     "email": "alex@cloverleaf.me"
   },
   "homepage": "https://cloverleaf.me",
+  "license": "MIT",
   "keywords": ["coaching", "cloverleaf", "personality", "feedback", "1-on-1", "leadership", "mcp"]
 }
